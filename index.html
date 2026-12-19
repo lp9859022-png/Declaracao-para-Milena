@@ -54,9 +54,7 @@ footer{text-align:center;padding:25px;color:#d9a0ab;font-size:.68rem;letter-spac
 </style>
 </head>
 <body>
-<audio id="bg-music" loop preload="metadata">
-<source src="musicas/Diga%20Sim%20Pra%20Mim%20--%20Desejo%20de%20Menina%20vol.4.mp3" type="audio/mpeg">
-</audio>
+<audio id="bg-music" loop preload="none"></audio>
 <button class="music-control" id="music-toggle" type="button" aria-label="Tocar música">♡ Tocar nossa música</button>
 <div class="petal" style="--x:8%;--s:13px;--r:35deg;--d:13s;--delay:-2s"></div>
 <div class="petal" style="--x:23%;--s:17px;--r:70deg;--d:17s;--delay:-8s"></div>
@@ -118,10 +116,21 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 const music=document.getElementById('bg-music');
 const musicButton=document.getElementById('music-toggle');
 music.volume=0.35;
+let musicReady=null;
+async function prepareMusic(){
+ if(!musicReady){
+  musicReady=(async()=>{
+   const paths=Array.from({length:8},(_,i)=>`musicas/audio-${String(i+1).padStart(2,'0')}.part`);
+   const chunks=await Promise.all(paths.map(async path=>{const response=await fetch(path);if(!response.ok)throw new Error('Falha ao carregar a música');return response.arrayBuffer();}));
+   music.src=URL.createObjectURL(new Blob(chunks,{type:'audio/mpeg'}));
+  })();
+ }
+ return musicReady;
+}
 musicButton.addEventListener('click',async()=>{
  if(music.paused){
-  try{await music.play();musicButton.textContent='♫ Pausar nossa música';musicButton.setAttribute('aria-label','Pausar música');}
-  catch(error){musicButton.textContent='Não foi possível tocar';}
+  try{await prepareMusic();await music.play();musicButton.textContent='♫ Pausar nossa música';musicButton.setAttribute('aria-label','Pausar música');}
+  catch(error){musicButton.textContent='Não foi possível tocar';musicReady=null;}
  }else{
   music.pause();musicButton.textContent='♡ Tocar nossa música';musicButton.setAttribute('aria-label','Tocar música');
  }
