@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3b101d">
+<title>Para Milena ♥</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#3b101d;--red:#8f263c;--rose:#d66b7e;--blush:#f5dce0;--paper:#fff8f5;--ink:#542b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--paper);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 15%,#76283b 0%,#4b1727 43%,#260d18 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#f6cbd2 .7px,transparent .7px);background-size:13px 13px}
+.petal{position:fixed;top:-12vh;left:var(--x);width:var(--s);height:calc(var(--s)*1.35);border-radius:80% 10% 80% 10%;background:linear-gradient(145deg,#ffd5dc,#c94d68 70%);opacity:0;transform:rotate(var(--r));pointer-events:none;z-index:5;animation:fall var(--d) linear var(--delay) infinite}
+@keyframes fall{0%{opacity:0;translate:0 -5vh;rotate:0deg}10%{opacity:.8}85%{opacity:.65}100%{opacity:0;translate:90px 115vh;rotate:500deg}}
+.wrap{width:min(980px,calc(100% - 38px));margin:auto;position:relative}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:62px 0}
+.hero-inner{max-width:700px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;color:#f0aab7;font-size:12px;letter-spacing:.28em;text-transform:uppercase}
+.ornament:before,.ornament:after{content:"";height:1px;width:48px;background:#e8a1af77}
+h1,h2,.script{font-family:'Playfair Display',serif;font-weight:400}
+h1{font-size:clamp(4rem,12vw,8.5rem);line-height:.92;letter-spacing:-.055em;margin:24px 0 18px;color:#fff0ed;text-shadow:0 8px 45px #17050c66}
+h1 span{display:block;color:#f0aab7;font-style:italic;font-size:.72em;margin-top:12px}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(1.35rem,3vw,2rem);font-style:italic;color:#ffe0e5;margin:25px auto 14px;line-height:1.3}
+.subtitle{color:#f1cbd1;font-size:clamp(.95rem,2vw,1.08rem);line-height:1.9;max-width:590px;margin:0 auto 30px;font-weight:300}
+.opening-art{width:min(270px,65vw);aspect-ratio:1;object-fit:contain;display:block;margin:0 auto 26px;border-radius:22px;mix-blend-mode:multiply;filter:drop-shadow(0 12px 22px #1a050a55);animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+.btn{border:1px solid #f2b5c1a8;background:linear-gradient(135deg,#d56b80,#9d304b);color:white;border-radius:999px;padding:15px 27px;font:500 .78rem 'DM Sans';letter-spacing:.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 30px #16050b55;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 15px 38px #e46e8955}
+.music-control{position:fixed;right:22px;bottom:22px;z-index:20;border:1px solid #f2b5c1a8;background:#5b1b30ee;color:#fff0ed;border-radius:999px;padding:13px 19px;font:500 .78rem 'DM Sans';letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 28px #12040a77;backdrop-filter:blur(8px)}
+.music-control:hover{background:#8f304b}
+section{padding:75px 0;border-top:1px solid #f3c4cc2b}
+.intro{text-align:center}.kicker{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:#f0aab7}
+h2{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.05;margin:17px 0 15px;color:#fff0ed}
+.note{max-width:700px;margin:35px auto 0;background:var(--paper);color:var(--ink);padding:clamp(26px,6vw,58px);border-radius:3px;box-shadow:0 22px 75px #15050b55;position:relative;transform:rotate(-.4deg)}
+.note:before{content:"";position:absolute;inset:10px;border:1px solid #c66a7b55;pointer-events:none}
+.note-top{font-family:'Playfair Display',serif;font-style:italic;color:#a34459;font-size:1.5rem}
+.letter-body{margin-top:25px;color:#542b35;font-size:1rem;line-height:1.9;text-align:left}
+.letter-body p{margin:0 0 19px}
+.letter-signature{margin-top:30px;color:#a34459;font-family:'Playfair Display',serif;font-style:italic;font-size:1.25rem;text-align:right}
+.cute-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,330px);gap:35px;align-items:center;max-width:790px;margin:auto}
+.cute-copy h2{margin-top:12px}.cute-copy p{color:#f1cbd1;line-height:1.85;font-weight:300}
+.cute-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 35%;border:8px solid #fff2ef;border-radius:5px;box-shadow:0 18px 55px #17050c66;transform:rotate(2deg);transition:transform .4s}
+.cute-photo:hover{transform:rotate(0) scale(1.025)}
+.closing{text-align:center;padding:95px 0 110px}
+.closing .script{font-size:clamp(2.3rem,6vw,4.5rem);font-style:italic;color:#ffe8eb;max-width:780px;margin:20px auto;line-height:1.16}
+.final-art{display:block;width:min(290px,72vw);aspect-ratio:1;object-fit:contain;margin:28px auto 16px;border-radius:18px;mix-blend-mode:multiply;filter:drop-shadow(0 12px 24px #17050c66);animation:float 5.5s ease-in-out infinite}
+.love-line{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.4rem);color:#ffdce2;margin:14px 0}
+footer{text-align:center;padding:25px;color:#d9a0ab;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:650px){.cute-section{grid-template-columns:1fr;gap:24px}.cute-photo{width:min(75%,290px);margin:auto}.hero{padding:45px 0}.note{transform:none}.music-control{right:14px;bottom:14px;padding:12px 15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<audio id="bg-music" loop preload="metadata">
+<source src="musicas/Diga%20Sim%20Pra%20Mim%20--%20Desejo%20de%20Menina%20vol.4.mp3" type="audio/mpeg">
+</audio>
+<button class="music-control" id="music-toggle" type="button" aria-label="Tocar música">♡ Tocar nossa música</button>
+<div class="petal" style="--x:8%;--s:13px;--r:35deg;--d:13s;--delay:-2s"></div>
+<div class="petal" style="--x:23%;--s:17px;--r:70deg;--d:17s;--delay:-8s"></div>
+<div class="petal" style="--x:44%;--s:12px;--r:15deg;--d:15s;--delay:-4s"></div>
+<div class="petal" style="--x:67%;--s:16px;--r:55deg;--d:19s;--delay:-11s"></div>
+<div class="petal" style="--x:86%;--s:14px;--r:25deg;--d:14s;--delay:-6s"></div>
+<main class="wrap">
+<header class="hero">
+<div class="hero-inner">
+<div class="ornament">Uma página feita para você</div>
+<img class="opening-art" src="imagens/i%20love%20u.jpg" alt="Desenho romântico de um casal abraçado">
+<h1>Para <span>Milena</span></h1>
+<div class="hero-title">Uma carta de declaração melhor do que a sua</div>
+<p class="subtitle">Milena, eu sei que você quer se declarar pra mim, mas, né? Eu sou melhor do que você. Então vim por meio deste pedido novamente pra te relembrar quem te ama mais nessa relação. E sou eu, claramente.</p>
+<button class="btn" id="start">Leia sua declaração</button>
+</div>
+</header>
+<section class="intro reveal" id="carta">
+<div class="kicker">Tudo o que eu queria te dizer</div>
+<h2>Com carinho,<br>para você.</h2>
+<div class="note">
+<div class="note-top">Minha querida Milena,</div>
+<div class="letter-body">
+<p>Milena, desde o dia em que te conheci, você se tornou uma das coisas mais especiais da minha vida. Você mudou a maneira como eu enxergava muita coisa e trouxe uma felicidade que eu já nem lembrava como era sentir.</p>
+
+<p>Eu sofria muito e estava passando pela depressão. Então você chegou e, de um jeito que talvez nem perceba, mudou meus dias. Sua presença me ajudou a encontrar felicidade de novo. Hoje eu acordo feliz, olho para o telefone e, quando vejo uma mensagem sua, meu dia já fica melhor. Fico ansioso para conversar contigo, saber como você está e dividir mais um pedacinho do meu dia com você.</p>
+
+<p>Talvez eu ainda esteja aprendendo a lidar com a saudade e com a intensidade desse sentimento, mas uma coisa eu sei: eu te amo, Milena. O que sinto por você é verdadeiro e muito importante para mim.</p>
+
+<p>A única coisa que eu quero é te fazer feliz e continuar construindo uma vida ao seu lado. Não me importa quanto tempo demore; eu quero, um dia, viver contigo, cuidar de você, te proteger e te zelar. Quero construir nossa vida juntos e, no futuro, realizar também o sonho de termos nossos filhos.</p>
+
+<p>Eu quero você na minha vida. Você é a mulher da minha vida, e eu quero continuar te escolhendo todos os dias. Eu te amo, Milena, do fundo do meu coração.</p>
+</div>
+<div class="letter-signature">Com todo o meu amor.</div>
+</div>
+</section>
+<section class="reveal">
+<div class="cute-section">
+<div class="cute-copy">
+<div class="kicker">Uma das minhas partes favoritas</div>
+<h2>Fofa mesmo sem fazer nada.</h2>
+<p>Milena, mesmo que você não sinta que é fofa ou negue que é fofa, pra mim você é a pessoa mais linda e bonita nesse mundo, mais fofa, mais perfeita de tudo. Não importa o que você diga, pra mim sempre vai ser fofa e engraçada. E eu não me importo com sua aparência. É você que me ilumina nesse mundo. Mesmo se eu fosse cego, eu ia continuar te amando porque eu não me importo com isso e te acho fofa.</p>
+</div>
+<img class="cute-photo" src="imagens/foda.jpg" alt="Foto divertida e fofa da Milena">
+</div>
+</section>
+<section class="closing reveal">
+<div class="kicker">E nunca se esqueça</div>
+<div class="script">Eu amo você, Milena.</div>
+<img class="final-art" src="imagens/my%20milena.jpg" alt="Desenho do personagem segurando uma placa escrito I love my Milena">
+<div class="love-line">I love my Milena ♥</div>
+</section>
+</main>
+<footer>Feito com amor · Para Milena</footer>
+<script>
+document.getElementById('start').addEventListener('click',()=>document.getElementById('carta').scrollIntoView({behavior:'smooth'}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const music=document.getElementById('bg-music');
+const musicButton=document.getElementById('music-toggle');
+music.volume=0.35;
+musicButton.addEventListener('click',async()=>{
+ if(music.paused){
+  try{await music.play();musicButton.textContent='♫ Pausar nossa música';musicButton.setAttribute('aria-label','Pausar música');}
+  catch(error){musicButton.textContent='Não foi possível tocar';}
+ }else{
+  music.pause();musicButton.textContent='♡ Tocar nossa música';musicButton.setAttribute('aria-label','Tocar música');
+ }
+});
+music.addEventListener('ended',()=>{musicButton.textContent='♡ Tocar nossa música';});
+</script>
+</body>
+</html>
